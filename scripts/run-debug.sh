@@ -6,4 +6,4 @@ project_root="$(cd "${script_dir}/.." && pwd)"
 
 cd "$project_root"
 
-./build-debug/source/OpenGLTemplate-App/OpenGLTemplate-App
+./build-debug/source/ImGuiTemplate-App/ImGuiTemplate-App

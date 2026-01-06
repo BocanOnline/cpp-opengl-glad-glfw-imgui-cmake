@@ -1,13 +1,14 @@
-# cpp-opengl-glad-glfw-cmake
-## Bocan Online C++ OpenGL Template
+# cpp-opengl-glad-glfw-imgui-cmake
+## Bocan Online C++ ImGui Template
 
 Template for C++ projects with cross-platform Graphical User Interface (GUI) 
-implemented using OpenGL, GLFW, and GLAD, imported and built using CMake.
+implemented using Dear ImGui, OpenGL, GLFW, and GLAD, imported and built 
+using CMake.
 
 ### Overview
 
 This repository is primarily a CMake template and a code reference for setting 
-up OpenGL projects using GLFW, GLAD, and GLM. 
+up Dear ImGui / OpenGL projects using GLFW, GLAD, and GLM. 
 
 Inspiration for this project started with this demonstration by 
 [onlyfastcode](https://www.youtube.com/watch?v=dA991DBSZh4). I referenced 

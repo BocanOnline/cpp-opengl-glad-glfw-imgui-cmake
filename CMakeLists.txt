@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 4.0)
 
-project(OpenGLTemplate CXX)
+project(ImGuiTemplate CXX)
 
 set(APP_NAME ${PROJECT_NAME}-App)
 set(CORE_NAME ${PROJECT_NAME}-Core)

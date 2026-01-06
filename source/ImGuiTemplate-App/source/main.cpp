@@ -3,7 +3,7 @@
 // author: Matthew Buchanan
 // 
 // license: The Unlicense
-// project: cpp-opengl-glfw-glad-cmake
+// project: cpp-opengl-glfw-glad-imgui-cmake
 // file: main.cpp
 ////////////////////////////////////////////////////////////////////////////////
 #include <iostream>
@@ -24,7 +24,7 @@
 ////////////////////////////////////////////////////////////////////////////////
 #define SCREEN_HEIGHT       1080
 #define SCREEN_WIDTH        1920
-#define WINDOW_TITLE        "Bocan Online C++ OpenGL 2D Demo"
+#define WINDOW_TITLE        "Bocan Online C++ Dear ImGui Demo"
 
 #define MODEL_LENGTH        100   // pixels
 #define CIRCLE_SEGMENTS     150   // number of points (must be divisible by 3)
